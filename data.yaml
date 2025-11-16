@@ -1,0 +1,4 @@
+names:
+  0: number_plate
+train: /kaggle/working/car_plate_dataset/images/train
+val: /kaggle/working/car_plate_dataset/images/val
